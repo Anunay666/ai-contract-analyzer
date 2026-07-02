@@ -1,6 +1,6 @@
 📄 Data-Equity: Automated Contract Extraction Using Snowflake Document AI
 
-This repository contains the complete implementation of an automated contract-processing pipeline built using Snowflake Document AI, Snowpark Python, and Snowflake Tasks. The goal of this project is to extract structured contract information—such as contractor name, signing date, RFP number, amounts, and task details—from large PDF documents efficiently and accurately. The system automatically detects large files, splits PDFs into chunks, processes them using Document AI, and stores the final extracted results in a unified Snowflake table.
+This repository contains the complete implementation of an automated contract processing pipeline built using Snowflake Document AI, Snowpark Python, and Snowflake Tasks. The goal of this project is to extract structured contract information such as contractor name, signing date, RFP number, amounts, and task details from large PDF documents efficiently and accurately. The system automatically detects large files, splits PDFs into chunks, processes them using Document AI, and stores the final extracted results in a unified Snowflake table.
 
 
 🎯 Project Objectives
